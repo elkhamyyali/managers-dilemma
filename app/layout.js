@@ -1,5 +1,9 @@
 import "./globals.css";
+import { Oswald, Inter } from "next/font/google";
 import { SITE } from "../lib/game";
+
+const display = Oswald({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display", display: "swap" });
+const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 const title = "The Manager's Dilemma: a 90-second football manager game";
 const description = "Six big calls in 90 seconds. Sub the star, park the bus, back the keeper. Keep the fans, the board and the dressing room on your side. Free, no sign-up.";
@@ -21,7 +25,7 @@ export default function RootLayout({ children }) {
     operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description,
   };
   return (
-    <html lang="en">
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         {children}
