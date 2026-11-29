@@ -1,106 +1,1838 @@
 [
-{"id":1,"min":70,"score":"0-0","title":"Stalemate at 70","text":"Your side has dominated but cannot score. A point is fine for the table. The crowd wants blood.","options":[
-{"label":"Throw on a second striker","out":"You go for it. The last 20 minutes are chaos, the stands are roaring.","fx":[8,-2,3]},
-{"label":"Hold shape, take the point","out":"Nothing happens. A tidy 0-0. The board nods, the fans whistle.","fx":[-6,5,1]},
-{"label":"Swap the tired midfielder for fresh legs","out":"Fresh legs, same plan. A late chance falls just wide.","fx":[2,2,2]}]},
-{"id":2,"min":55,"score":"1-0 down","title":"The star is sulking","text":"Your best player is walking, shouting at the wingers and ignoring your instructions.","options":[
-{"label":"Sub him off, publicly","out":"Message sent. He storms down the tunnel. The room goes quiet.","fx":[-3,2,-9]},
-{"label":"Have a word on the touchline","out":"He nods. A little more effort. Nobody saw a thing.","fx":[1,1,5]},
-{"label":"Ignore it and hope he scores","out":"He does not score. The rest of the squad noticed you let it slide.","fx":[-2,-1,-6]}]},
-{"id":3,"min":88,"score":"2-1 up","title":"Park the bus?","text":"You lead by one with two minutes plus stoppage left. The opponent has pushed the keeper up.","options":[
-{"label":"Bring on a fifth defender","out":"Ugly, effective, and the whistle goes. Three points.","fx":[-2,6,2]},
-{"label":"Keep attacking to kill the game","out":"A bold counter nearly wins it 3-1. Your heart rate does not recover.","fx":[6,-1,2]},
-{"label":"Take the corner flag and waste time","out":"Classic. The opposition bench is furious. The ref books two of your players.","fx":[1,3,-3]}]},
-{"id":4,"min":30,"score":"0-0","title":"Early injury","text":"Your captain pulls up with a hamstring. He says he can run it off.","options":[
-{"label":"Sub him immediately","out":"Wise. He was out for three weeks, not three months.","fx":[0,4,3]},
-{"label":"Let him carry on","out":"He plays 20 more minutes then collapses. Injured for two months.","fx":[1,-6,-4]},
-{"label":"Ask the physio for a quick verdict","out":"Thirty seconds lost, right call made. The physio gets the credit.","fx":[0,2,4]}]},
-{"id":5,"min":15,"score":"0-0","title":"Red card, first half","text":"Your centre-back is sent off. Harsh, maybe. You have 75 minutes to survive.","options":[
-{"label":"Switch to a back five","out":"You hang on. It is not pretty but the plan works.","fx":[-3,5,4]},
-{"label":"Stay with your normal shape","out":"You get picked apart down the left. 3-0 at the break.","fx":[-5,-5,-2]},
-{"label":"Pull a winger back, keep the front two","out":"A bit of both. You nick a draw and look clever.","fx":[3,3,3]}]},
-{"id":6,"min":0,"score":"pre-match","title":"The press conference","text":"A journalist asks if your job is under pressure. The camera light is red.","options":[
-{"label":"Calm: \"I only think about the next game\"","out":"Standard. Forgotten by dinner.","fx":[0,3,1]},
-{"label":"Fire back at the journalist","out":"The clip goes viral. Fans love it, the board does not.","fx":[7,-6,2]},
-{"label":"Praise the players by name","out":"Three headlines about team spirit. The dressing room loves it.","fx":[2,1,7]}]},
-{"id":7,"min":65,"score":"1-1","title":"Penalty argument","text":"Penalty to you. Your usual taker is on the pitch but your teenage prodigy is begging to take it.","options":[
-{"label":"Let the regular taker step up","out":"Cool, clinical, 2-1. The prodigy sulks for an hour.","fx":[3,3,-2]},
-{"label":"Give the kid the ball","out":"He buries it. The stadium goes mad. The veterans are not happy.","fx":[8,0,-1]},
-{"label":"Let them decide among themselves","out":"They argue for a minute. The ref gets bored. A stroppy taker misses.","fx":[-4,-3,-4]}]},
-{"id":8,"min":45,"score":"3-0 down","title":"Half-time disaster","text":"You are three down at half-time. The dressing room is silent. All eyes on you.","options":[
-{"label":"Shout. Loudly.","out":"The mugs rattle. Nobody listens.","fx":[-2,0,-8]},
-{"label":"Quiet reset, one tactical fix","out":"You get a 3-2 finish. Not enough, but a reaction.","fx":[4,2,6]},
-{"label":"Change three players and the formation","out":"Total chaos. It could have gone either way. It goes badly.","fx":[-4,-4,-3]}]},
-{"id":9,"min":80,"score":"1-1","title":"The goalkeeper gamble","text":"Your goalkeeper just made a howler. The backup is 19 and has never played a pro game.","options":[
-{"label":"Stay with the keeper, back him","out":"He makes two big saves. The whole squad respects you for it.","fx":[3,0,8]},
-{"label":"Bring on the teenager","out":"The kid's debut ends in a clean sheet and a hero's welcome.","fx":[7,-1,-2]},
-{"label":"Tell the defence to protect him","out":"Sensible and boring. Nothing happens either way.","fx":[0,3,2]}]},
-{"id":10,"min":0,"score":"pre-match","title":"The leaked team sheet","text":"Your line-up has leaked on social media an hour before kick-off. The opponent has changed their plan.","options":[
-{"label":"Change your line-up","out":"Smart. The opponent now has to guess again.","fx":[2,3,2]},
-{"label":"Stick with the plan, plan beats guessing","out":"Confident. It works. Barely.","fx":[1,2,3]},
-{"label":"Investigate who leaked it","out":"Nobody admits it. Trust in the dressing room cracks.","fx":[-2,0,-8]}]},
-{"id":11,"min":60,"score":"0-1","title":"The loan-star returns","text":"A player on loan from a rival scores against his own club... and wants to celebrate wildly.","options":[
-{"label":"Tell him to stay calm","out":"Respectful. The fans of both sides notice.","fx":[-2,5,2]},
-{"label":"Let him celebrate","out":"Cheers from your fans, outrage in the visitors' section.","fx":[6,-3,1]},
-{"label":"Sub him off next minute","out":"Weird but effective. He knows you run this.","fx":[0,1,-4]}]},
-{"id":12,"min":0,"score":"pre-match","title":"The owner's request","text":"The owner calls at 8am. He wants the club's most expensive signing to start, even though he is out of form.","options":[
-{"label":"Start him, keep the boss happy","out":"A flat display. The owner is happy anyway. The squad is not.","fx":[-3,8,-5]},
-{"label":"Politely refuse, pick your best XI","out":"You win. The owner says nothing, but remembers.","fx":[3,-4,5]},
-{"label":"Compromise: bring him on at 60","out":"He gets 30 minutes, scores a cheap goal. Everybody pretends it was planned.","fx":[2,3,0]}]},
-{"id":13,"min":75,"score":"2-2","title":"Derby day","text":"It is the derby. Your pitch is wet, the crowd is wild. One substitution left.","options":[
-{"label":"Attack: bring on a forward","out":"A late goal! The stadium shakes. Your coat is soaked in beer.","fx":[9,0,2]},
-{"label":"Defend: bring on a defender","out":"A draw. The fans boo, but you still have the point.","fx":[-5,4,1]},
-{"label":"Save the sub for extra legs later","out":"The game goes flat. Nobody understands why you waited.","fx":[-3,-1,-2]}]},
-{"id":14,"min":50,"score":"1-0 up","title":"Youth or experience","text":"Your veteran striker is tired. The academy kid is warmed up and itching.","options":[
-{"label":"Give the veteran 20 more minutes","out":"Wise heads rule. He wins a vital free kick.","fx":[0,3,3]},
-{"label":"Throw the kid on","out":"He scores a screamer. The academy wins a headline.","fx":[7,1,2]},
-{"label":"Bring both on, rest the winger","out":"Smart rotation. The winger thanks you quietly.","fx":[2,2,5]}]},
-{"id":15,"min":0,"score":"pre-match","title":"Training ground bust-up","text":"Two of your starters had a fight at training. Both say sorry. You have a derby tomorrow.","options":[
-{"label":"Drop both","out":"Discipline, but you lose two key men.","fx":[-3,2,4]},
-{"label":"Play both, ask them to shake hands","out":"They tackle each other in the first minute. They also combine for a goal.","fx":[3,-1,-2]},
-{"label":"Drop the one who started it","out":"Fair, clean, and the room agrees.","fx":[0,2,6]}]},
-{"id":16,"min":85,"score":"0-1","title":"Throw the keeper up?","text":"One goal down, five minutes plus stoppage left. A corner for you.","options":[
-{"label":"Send the keeper up","out":"He heads it in! Madness! ... then they score on the break. Football.","fx":[5,-3,2]},
-{"label":"Keep it normal","out":"A late equaliser does not come. You lose 1-0.","fx":[-4,2,-1]},
-{"label":"Play a short corner","out":"Neat. Wasteful. The clock ticks.","fx":[-2,0,-1]}]},
-{"id":17,"min":0,"score":"pre-match","title":"Agent drama","text":"A player's agent has told the press his client is unhappy and wants out. He is on your bench for tonight.","options":[
-{"label":"Bench him publicly","out":"The agent backs down. The player is furious and stops talking to you.","fx":[0,2,-6]},
-{"label":"Start him and say nothing","out":"He plays his heart out. Everyone is confused. It works.","fx":[3,2,3]},
-{"label":"Release a short statement backing him","out":"Both sides calm down. The press moves on.","fx":[2,0,5]}]},
-{"id":18,"min":35,"score":"1-1","title":"Tactical foul","text":"Their winger is destroying your full-back. Your full-back wants to 'sort him out' and take a yellow.","options":[
-{"label":"Tell him to stay disciplined","out":"He grits his teeth. He also gets nutmegged twice.","fx":[-1,3,0]},
-{"label":"Switch flanks","out":"Clever. The winger cannot find his rhythm.","fx":[2,3,4]},
-{"label":"Let him take one for the team","out":"A yellow card, and the winger goes quiet. Risky but it works.","fx":[3,-3,2]}]},
-{"id":19,"min":0,"score":"pre-match","title":"Fan group demands","text":"The ultras ask you to promise a title in return for a banner of support.","options":[
-{"label":"Promise a title","out":"The banner goes up. Every loss now feels heavier.","fx":[9,-3,-3]},
-{"label":"Promise effort, not trophies","out":"The banner goes up, politely. It makes the local news.","fx":[3,4,1]},
-{"label":"Decline politely","out":"Respect for honesty. The banner stays in a cupboard.","fx":[-4,2,2]}]},
-{"id":20,"min":78,"score":"1-0 up","title":"VAR drama","text":"A goal has been disallowed against you. The replay looks unclear. Your players are surrounding the ref.","options":[
-{"label":"Calm them down","out":"You rescue the situation. Sensible. Boring.","fx":[-2,5,3]},
-{"label":"Join the protest","out":"Yellow card for you. The crowd adores it.","fx":[7,-5,2]},
-{"label":"Get on with the next phase","out":"You wait out the review. The call stands. You nick the win.","fx":[2,3,2]}]},
-{"id":21,"min":0,"score":"pre-match","title":"Transfer window panic","text":"It is deadline day. The board offers you a big-name striker or a cheap solid defender.","options":[
-{"label":"The big-name striker","out":"Headlines, shirt sales, goals. Some wage-bill nerves.","fx":[8,-3,-2]},
-{"label":"The solid defender","out":"Boring, brilliant. The back line looks tight.","fx":[-1,5,4]},
-{"label":"Neither, trust the squad","out":"The squad hears you. The board hears nothing but silence.","fx":[0,-4,7]}]},
-{"id":22,"min":60,"score":"2-0 up","title":"Complacency","text":"Two nil up and your side is playing like it is already over. The opponent smells blood.","options":[
-{"label":"Sharpen up, shout from the touchline","out":"They respond. The game ends quietly.","fx":[1,3,2]},
-{"label":"Make two subs to change the tempo","out":"New legs, new energy. A third goal seals it.","fx":[4,2,3]},
-{"label":"Leave it, they know what they are doing","out":"They concede two in ten minutes. You hold on, barely.","fx":[-4,-3,-1]}]},
-{"id":23,"min":90,"score":"1-1","title":"Last-minute free kick","text":"A free kick, 25 yards out, final seconds. Your star and your set-piece specialist both want it.","options":[
-{"label":"The star takes it","out":"Over the bar. The star blames the ball.","fx":[-2,0,-1]},
-{"label":"The specialist takes it","out":"Top corner. Pandemonium. You nearly lose your jacket.","fx":[9,3,3]},
-{"label":"Cross it in for a header","out":"Defended. Fine. The ref blows.","fx":[-3,2,0]}]},
-{"id":24,"min":0,"score":"pre-match","title":"Rotate or not","text":"Three games in a week. Your best XI is shattered but the next game is a must-win.","options":[
-{"label":"Rotate heavily","out":"Fresh legs, different faces. The board raises an eyebrow.","fx":[-1,-2,7]},
-{"label":"Play your best XI again","out":"A big win, then two injuries next week.","fx":[3,3,-5]},
-{"label":"Rotate half, keep the spine","out":"Balanced. Boring. Mostly right.","fx":[2,3,3]}]},
-{"id":25,"min":42,"score":"0-0","title":"Fighting for the ball","text":"Two players want to take throw-ins and corners. Both are good. It is distracting.","options":[
-{"label":"Let the captain choose","out":"Easy. The captain is happy. The other wants to be captain.","fx":[0,1,3]},
-{"label":"Assign set pieces by drill data","out":"Clinical, a bit cold. The data is right.","fx":[1,4,-1]},
-{"label":"Flip a coin","out":"Fun, but the dressing room is baffled.","fx":[2,-3,1]}]},
-{"id":26,"min":0,"score":"pre-match","title":"Social media storm","text":"A teenage player posted a joke about the opponent. The clip is spreading.","options":[
-{"label":"Make him apologise","out":"He does it. The story ends in two days.","fx":[-1,4,1]},
-{"label":"Laugh it off","out":"The joke gets 2 million views. The opposition is furious.","fx":[6,-4,2]},
-{"label":"Quietly ban his phone for a week","out":"Awkward, but he learns. The squad quietly approves.","fx":[0,3,4]}]}
+{
+"id": 1,
+"min": 70,
+"score": "0-0",
+"title": "Stalemate at 70",
+"text": "Your side has dominated but cannot score. A point is fine for the table. The crowd wants blood.",
+"options": [
+{
+"label": "Throw on a second striker",
+"out": "You go for it. The last 20 minutes are chaos, the stands are roaring.",
+"fx": [
+8,
+-2,
+3
+]
+},
+{
+"label": "Hold shape, take the point",
+"out": "Nothing happens. A tidy 0-0. The board nods, the fans whistle.",
+"fx": [
+-6,
+5,
+1
+]
+},
+{
+"label": "Swap the tired midfielder for fresh legs",
+"out": "Fresh legs, same plan. A late chance falls just wide.",
+"fx": [
+2,
+2,
+2
+]
+}
+]
+},
+{
+"id": 2,
+"min": 55,
+"score": "1-0 down",
+"title": "The star is sulking",
+"text": "Your best player is walking, shouting at the wingers and ignoring your instructions.",
+"options": [
+{
+"label": "Sub him off, publicly",
+"out": "Message sent. He storms down the tunnel. The room goes quiet.",
+"fx": [
+-3,
+2,
+-9
+]
+},
+{
+"label": "Have a word on the touchline",
+"out": "He nods. A little more effort. Nobody saw a thing.",
+"fx": [
+1,
+1,
+5
+]
+},
+{
+"label": "Ignore it and hope he scores",
+"out": "He does not score. The rest of the squad noticed you let it slide.",
+"fx": [
+-2,
+-1,
+-6
+]
+}
+]
+},
+{
+"id": 3,
+"min": 88,
+"score": "2-1 up",
+"title": "Park the bus?",
+"text": "You lead by one with two minutes plus stoppage left. The opponent has pushed the keeper up.",
+"options": [
+{
+"label": "Bring on a fifth defender",
+"out": "Ugly, effective, and the whistle goes. Three points.",
+"fx": [
+-2,
+6,
+2
+]
+},
+{
+"label": "Keep attacking to kill the game",
+"out": "A bold counter nearly wins it 3-1. Your heart rate does not recover.",
+"fx": [
+6,
+-1,
+2
+]
+},
+{
+"label": "Take the corner flag and waste time",
+"out": "Classic. The opposition bench is furious. The ref books two of your players.",
+"fx": [
+1,
+3,
+-3
+]
+}
+]
+},
+{
+"id": 4,
+"min": 30,
+"score": "0-0",
+"title": "Early injury",
+"text": "Your captain pulls up with a hamstring. He says he can run it off.",
+"options": [
+{
+"label": "Sub him immediately",
+"out": "Wise. He was out for three weeks, not three months.",
+"fx": [
+0,
+4,
+3
+]
+},
+{
+"label": "Let him carry on",
+"out": "He plays 20 more minutes then collapses. Injured for two months.",
+"fx": [
+1,
+-6,
+-4
+]
+},
+{
+"label": "Ask the physio for a quick verdict",
+"out": "Thirty seconds lost, right call made. The physio gets the credit.",
+"fx": [
+0,
+2,
+4
+]
+}
+]
+},
+{
+"id": 5,
+"min": 15,
+"score": "0-0",
+"title": "Red card, first half",
+"text": "Your centre-back is sent off. Harsh, maybe. You have 75 minutes to survive.",
+"options": [
+{
+"label": "Switch to a back five",
+"out": "You hang on. It is not pretty but the plan works.",
+"fx": [
+-3,
+5,
+4
+]
+},
+{
+"label": "Stay with your normal shape",
+"out": "You get picked apart down the left. 3-0 at the break.",
+"fx": [
+-5,
+-5,
+-2
+]
+},
+{
+"label": "Pull a winger back, keep the front two",
+"out": "A bit of both. You nick a draw and look clever.",
+"fx": [
+3,
+3,
+3
+]
+}
+]
+},
+{
+"id": 6,
+"min": 0,
+"score": "pre-match",
+"title": "The press conference",
+"text": "A journalist asks if your job is under pressure. The camera light is red.",
+"options": [
+{
+"label": "Calm: \"I only think about the next game\"",
+"out": "Standard. Forgotten by dinner.",
+"fx": [
+0,
+3,
+1
+]
+},
+{
+"label": "Fire back at the journalist",
+"out": "The clip goes viral. Fans love it, the board does not.",
+"fx": [
+7,
+-6,
+2
+]
+},
+{
+"label": "Praise the players by name",
+"out": "Three headlines about team spirit. The dressing room loves it.",
+"fx": [
+2,
+1,
+7
+]
+}
+]
+},
+{
+"id": 7,
+"min": 65,
+"score": "1-1",
+"title": "Penalty argument",
+"text": "Penalty to you. Your usual taker is on the pitch but your teenage prodigy is begging to take it.",
+"options": [
+{
+"label": "Let the regular taker step up",
+"out": "Cool, clinical, 2-1. The prodigy sulks for an hour.",
+"fx": [
+3,
+3,
+-2
+]
+},
+{
+"label": "Give the kid the ball",
+"out": "He buries it. The stadium goes mad. The veterans are not happy.",
+"fx": [
+8,
+0,
+-1
+]
+},
+{
+"label": "Let them decide among themselves",
+"out": "They argue for a minute. The ref gets bored. A stroppy taker misses.",
+"fx": [
+-4,
+-3,
+-4
+]
+}
+]
+},
+{
+"id": 8,
+"min": 45,
+"score": "3-0 down",
+"title": "Half-time disaster",
+"text": "You are three down at half-time. The dressing room is silent. All eyes on you.",
+"options": [
+{
+"label": "Shout. Loudly.",
+"out": "The mugs rattle. Nobody listens.",
+"fx": [
+-2,
+0,
+-8
+]
+},
+{
+"label": "Quiet reset, one tactical fix",
+"out": "You get a 3-2 finish. Not enough, but a reaction.",
+"fx": [
+4,
+2,
+6
+]
+},
+{
+"label": "Change three players and the formation",
+"out": "Total chaos. It could have gone either way. It goes badly.",
+"fx": [
+-4,
+-4,
+-3
+]
+}
+]
+},
+{
+"id": 9,
+"min": 80,
+"score": "1-1",
+"title": "The goalkeeper gamble",
+"text": "Your goalkeeper just made a howler. The backup is 19 and has never played a pro game.",
+"options": [
+{
+"label": "Stay with the keeper, back him",
+"out": "He makes two big saves. The whole squad respects you for it.",
+"fx": [
+3,
+0,
+8
+]
+},
+{
+"label": "Bring on the teenager",
+"out": "The kid's debut ends in a clean sheet and a hero's welcome.",
+"fx": [
+7,
+-1,
+-2
+]
+},
+{
+"label": "Tell the defence to protect him",
+"out": "Sensible and boring. Nothing happens either way.",
+"fx": [
+0,
+3,
+2
+]
+}
+]
+},
+{
+"id": 10,
+"min": 0,
+"score": "pre-match",
+"title": "The leaked team sheet",
+"text": "Your line-up has leaked on social media an hour before kick-off. The opponent has changed their plan.",
+"options": [
+{
+"label": "Change your line-up",
+"out": "Smart. The opponent now has to guess again.",
+"fx": [
+2,
+3,
+2
+]
+},
+{
+"label": "Stick with the plan, plan beats guessing",
+"out": "Confident. It works. Barely.",
+"fx": [
+1,
+2,
+3
+]
+},
+{
+"label": "Investigate who leaked it",
+"out": "Nobody admits it. Trust in the dressing room cracks.",
+"fx": [
+-2,
+0,
+-8
+]
+}
+]
+},
+{
+"id": 11,
+"min": 60,
+"score": "0-1",
+"title": "The loan-star returns",
+"text": "A player on loan from a rival scores against his own club... and wants to celebrate wildly.",
+"options": [
+{
+"label": "Tell him to stay calm",
+"out": "Respectful. The fans of both sides notice.",
+"fx": [
+-2,
+5,
+2
+]
+},
+{
+"label": "Let him celebrate",
+"out": "Cheers from your fans, outrage in the visitors' section.",
+"fx": [
+6,
+-3,
+1
+]
+},
+{
+"label": "Sub him off next minute",
+"out": "Weird but effective. He knows you run this.",
+"fx": [
+0,
+1,
+-4
+]
+}
+]
+},
+{
+"id": 12,
+"min": 0,
+"score": "pre-match",
+"title": "The owner's request",
+"text": "The owner calls at 8am. He wants the club's most expensive signing to start, even though he is out of form.",
+"options": [
+{
+"label": "Start him, keep the boss happy",
+"out": "A flat display. The owner is happy anyway. The squad is not.",
+"fx": [
+-3,
+8,
+-5
+]
+},
+{
+"label": "Politely refuse, pick your best XI",
+"out": "You win. The owner says nothing, but remembers.",
+"fx": [
+3,
+-4,
+5
+]
+},
+{
+"label": "Compromise: bring him on at 60",
+"out": "He gets 30 minutes, scores a cheap goal. Everybody pretends it was planned.",
+"fx": [
+2,
+3,
+0
+]
+}
+]
+},
+{
+"id": 13,
+"min": 75,
+"score": "2-2",
+"title": "Derby day",
+"text": "It is the derby. Your pitch is wet, the crowd is wild. One substitution left.",
+"options": [
+{
+"label": "Attack: bring on a forward",
+"out": "A late goal! The stadium shakes. Your coat is soaked in beer.",
+"fx": [
+9,
+0,
+2
+]
+},
+{
+"label": "Defend: bring on a defender",
+"out": "A draw. The fans boo, but you still have the point.",
+"fx": [
+-5,
+4,
+1
+]
+},
+{
+"label": "Save the sub for extra legs later",
+"out": "The game goes flat. Nobody understands why you waited.",
+"fx": [
+-3,
+-1,
+-2
+]
+}
+]
+},
+{
+"id": 14,
+"min": 50,
+"score": "1-0 up",
+"title": "Youth or experience",
+"text": "Your veteran striker is tired. The academy kid is warmed up and itching.",
+"options": [
+{
+"label": "Give the veteran 20 more minutes",
+"out": "Wise heads rule. He wins a vital free kick.",
+"fx": [
+0,
+3,
+3
+]
+},
+{
+"label": "Throw the kid on",
+"out": "He scores a screamer. The academy wins a headline.",
+"fx": [
+7,
+1,
+2
+]
+},
+{
+"label": "Bring both on, rest the winger",
+"out": "Smart rotation. The winger thanks you quietly.",
+"fx": [
+2,
+2,
+5
+]
+}
+]
+},
+{
+"id": 15,
+"min": 0,
+"score": "pre-match",
+"title": "Training ground bust-up",
+"text": "Two of your starters had a fight at training. Both say sorry. You have a derby tomorrow.",
+"options": [
+{
+"label": "Drop both",
+"out": "Discipline, but you lose two key men.",
+"fx": [
+-3,
+2,
+4
+]
+},
+{
+"label": "Play both, ask them to shake hands",
+"out": "They tackle each other in the first minute. They also combine for a goal.",
+"fx": [
+3,
+-1,
+-2
+]
+},
+{
+"label": "Drop the one who started it",
+"out": "Fair, clean, and the room agrees.",
+"fx": [
+0,
+2,
+6
+]
+}
+]
+},
+{
+"id": 16,
+"min": 85,
+"score": "0-1",
+"title": "Throw the keeper up?",
+"text": "One goal down, five minutes plus stoppage left. A corner for you.",
+"options": [
+{
+"label": "Send the keeper up",
+"out": "He heads it in! Madness! ... then they score on the break. Football.",
+"fx": [
+5,
+-3,
+2
+]
+},
+{
+"label": "Keep it normal",
+"out": "A late equaliser does not come. You lose 1-0.",
+"fx": [
+-4,
+2,
+-1
+]
+},
+{
+"label": "Play a short corner",
+"out": "Neat. Wasteful. The clock ticks.",
+"fx": [
+-2,
+0,
+-1
+]
+}
+]
+},
+{
+"id": 17,
+"min": 0,
+"score": "pre-match",
+"title": "Agent drama",
+"text": "A player's agent has told the press his client is unhappy and wants out. He is on your bench for tonight.",
+"options": [
+{
+"label": "Bench him publicly",
+"out": "The agent backs down. The player is furious and stops talking to you.",
+"fx": [
+0,
+2,
+-6
+]
+},
+{
+"label": "Start him and say nothing",
+"out": "He plays his heart out. Everyone is confused. It works.",
+"fx": [
+3,
+2,
+3
+]
+},
+{
+"label": "Release a short statement backing him",
+"out": "Both sides calm down. The press moves on.",
+"fx": [
+2,
+0,
+5
+]
+}
+]
+},
+{
+"id": 18,
+"min": 35,
+"score": "1-1",
+"title": "Tactical foul",
+"text": "Their winger is destroying your full-back. Your full-back wants to 'sort him out' and take a yellow.",
+"options": [
+{
+"label": "Tell him to stay disciplined",
+"out": "He grits his teeth. He also gets nutmegged twice.",
+"fx": [
+-1,
+3,
+0
+]
+},
+{
+"label": "Switch flanks",
+"out": "Clever. The winger cannot find his rhythm.",
+"fx": [
+2,
+3,
+4
+]
+},
+{
+"label": "Let him take one for the team",
+"out": "A yellow card, and the winger goes quiet. Risky but it works.",
+"fx": [
+3,
+-3,
+2
+]
+}
+]
+},
+{
+"id": 19,
+"min": 0,
+"score": "pre-match",
+"title": "Fan group demands",
+"text": "The ultras ask you to promise a title in return for a banner of support.",
+"options": [
+{
+"label": "Promise a title",
+"out": "The banner goes up. Every loss now feels heavier.",
+"fx": [
+9,
+-3,
+-3
+]
+},
+{
+"label": "Promise effort, not trophies",
+"out": "The banner goes up, politely. It makes the local news.",
+"fx": [
+3,
+4,
+1
+]
+},
+{
+"label": "Decline politely",
+"out": "Respect for honesty. The banner stays in a cupboard.",
+"fx": [
+-4,
+2,
+2
+]
+}
+]
+},
+{
+"id": 20,
+"min": 78,
+"score": "1-0 up",
+"title": "VAR drama",
+"text": "A goal has been disallowed against you. The replay looks unclear. Your players are surrounding the ref.",
+"options": [
+{
+"label": "Calm them down",
+"out": "You rescue the situation. Sensible. Boring.",
+"fx": [
+-2,
+5,
+3
+]
+},
+{
+"label": "Join the protest",
+"out": "Yellow card for you. The crowd adores it.",
+"fx": [
+7,
+-5,
+2
+]
+},
+{
+"label": "Get on with the next phase",
+"out": "You wait out the review. The call stands. You nick the win.",
+"fx": [
+2,
+3,
+2
+]
+}
+]
+},
+{
+"id": 21,
+"min": 0,
+"score": "pre-match",
+"title": "Transfer window panic",
+"text": "It is deadline day. The board offers you a big-name striker or a cheap solid defender.",
+"options": [
+{
+"label": "The big-name striker",
+"out": "Headlines, shirt sales, goals. Some wage-bill nerves.",
+"fx": [
+8,
+-3,
+-2
+]
+},
+{
+"label": "The solid defender",
+"out": "Boring, brilliant. The back line looks tight.",
+"fx": [
+-1,
+5,
+4
+]
+},
+{
+"label": "Neither, trust the squad",
+"out": "The squad hears you. The board hears nothing but silence.",
+"fx": [
+0,
+-4,
+7
+]
+}
+]
+},
+{
+"id": 22,
+"min": 60,
+"score": "2-0 up",
+"title": "Complacency",
+"text": "Two nil up and your side is playing like it is already over. The opponent smells blood.",
+"options": [
+{
+"label": "Sharpen up, shout from the touchline",
+"out": "They respond. The game ends quietly.",
+"fx": [
+1,
+3,
+2
+]
+},
+{
+"label": "Make two subs to change the tempo",
+"out": "New legs, new energy. A third goal seals it.",
+"fx": [
+4,
+2,
+3
+]
+},
+{
+"label": "Leave it, they know what they are doing",
+"out": "They concede two in ten minutes. You hold on, barely.",
+"fx": [
+-4,
+-3,
+-1
+]
+}
+]
+},
+{
+"id": 23,
+"min": 90,
+"score": "1-1",
+"title": "Last-minute free kick",
+"text": "A free kick, 25 yards out, final seconds. Your star and your set-piece specialist both want it.",
+"options": [
+{
+"label": "The star takes it",
+"out": "Over the bar. The star blames the ball.",
+"fx": [
+-2,
+0,
+-1
+]
+},
+{
+"label": "The specialist takes it",
+"out": "Top corner. Pandemonium. You nearly lose your jacket.",
+"fx": [
+9,
+3,
+3
+]
+},
+{
+"label": "Cross it in for a header",
+"out": "Defended. Fine. The ref blows.",
+"fx": [
+-3,
+2,
+0
+]
+}
+]
+},
+{
+"id": 24,
+"min": 0,
+"score": "pre-match",
+"title": "Rotate or not",
+"text": "Three games in a week. Your best XI is shattered but the next game is a must-win.",
+"options": [
+{
+"label": "Rotate heavily",
+"out": "Fresh legs, different faces. The board raises an eyebrow.",
+"fx": [
+-1,
+-2,
+7
+]
+},
+{
+"label": "Play your best XI again",
+"out": "A big win, then two injuries next week.",
+"fx": [
+3,
+3,
+-5
+]
+},
+{
+"label": "Rotate half, keep the spine",
+"out": "Balanced. Boring. Mostly right.",
+"fx": [
+2,
+3,
+3
+]
+}
+]
+},
+{
+"id": 25,
+"min": 42,
+"score": "0-0",
+"title": "Fighting for the ball",
+"text": "Two players want to take throw-ins and corners. Both are good. It is distracting.",
+"options": [
+{
+"label": "Let the captain choose",
+"out": "Easy. The captain is happy. The other wants to be captain.",
+"fx": [
+0,
+1,
+3
+]
+},
+{
+"label": "Assign set pieces by drill data",
+"out": "Clinical, a bit cold. The data is right.",
+"fx": [
+1,
+4,
+-1
+]
+},
+{
+"label": "Flip a coin",
+"out": "Fun, but the dressing room is baffled.",
+"fx": [
+2,
+-3,
+1
+]
+}
+]
+},
+{
+"id": 26,
+"min": 0,
+"score": "pre-match",
+"title": "Social media storm",
+"text": "A teenage player posted a joke about the opponent. The clip is spreading.",
+"options": [
+{
+"label": "Make him apologise",
+"out": "He does it. The story ends in two days.",
+"fx": [
+-1,
+4,
+1
+]
+},
+{
+"label": "Laugh it off",
+"out": "The joke gets 2 million views. The opposition is furious.",
+"fx": [
+6,
+-4,
+2
+]
+},
+{
+"label": "Quietly ban his phone for a week",
+"out": "Awkward, but he learns. The squad quietly approves.",
+"fx": [
+0,
+3,
+4
+]
+}
+]
+},
+{
+"id": 27,
+"min": 0,
+"score": "pre-match",
+"title": "The captain's armband",
+"text": "Your captain is on the bench for a month with injury. The vice-captain wants the armband. So does the loudest voice in the dressing room.",
+"options": [
+{
+"label": "Give it to the vice-captain",
+"out": "Straightforward. The loud one grumbles, then gets on with it.",
+"fx": [
+1,
+3,
+3
+]
+},
+{
+"label": "Give it to the loud one",
+"out": "He leads by shouting. Half the squad loves it, half hides.",
+"fx": [
+3,
+-2,
+-2
+]
+},
+{
+"label": "Rotate the armband each game",
+"out": "Fair on paper. Nobody knows who to follow.",
+"fx": [
+-2,
+-1,
+4
+]
+}
+]
+},
+{
+"id": 28,
+"min": 25,
+"score": "0-1",
+"title": "Early goal conceded",
+"text": "You are a goal down after 25 minutes from a sloppy short pass. The back line looks shaky.",
+"options": [
+{
+"label": "Tell them to keep passing out from the back",
+"out": "Brave. It works, then it doesn't, then it does.",
+"fx": [
+4,
+-2,
+4
+]
+},
+{
+"label": "Ban short passes, go long",
+"out": "Safe and ugly. The fans groan, the defence relaxes.",
+"fx": [
+-4,
+3,
+2
+]
+},
+{
+"label": "Change nothing, praise the reaction",
+"out": "Calm hands. The team settles and equalises before half-time.",
+"fx": [
+2,
+2,
+5
+]
+}
+]
+},
+{
+"id": 29,
+"min": 68,
+"score": "1-1",
+"title": "The time-wasting keeper",
+"text": "Their keeper has been taking 30 seconds on every goal kick. The crowd is furious. The ref is not.",
+"options": [
+{
+"label": "Complain to the fourth official",
+"out": "Politely ignored. You look weak.",
+"fx": [
+1,
+-1,
+-2
+]
+},
+{
+"label": "Ignore it and keep playing",
+"out": "Smart. The keeper is booked and the rhythm breaks.",
+"fx": [
+0,
+3,
+3
+]
+},
+{
+"label": "Tell your players to do the same later",
+"out": "You win the game of nerves. The league office frowns.",
+"fx": [
+3,
+-4,
+1
+]
+}
+]
+},
+{
+"id": 30,
+"min": 0,
+"score": "pre-match",
+"title": "The bonus row",
+"text": "The squad wants a better win bonus before a big cup tie. The board says no.",
+"options": [
+{
+"label": "Back the board",
+"out": "Business-like. The dressing room whispers.",
+"fx": [
+-1,
+6,
+-6
+]
+},
+{
+"label": "Back the players",
+"out": "The board is annoyed. The players run through walls.",
+"fx": [
+1,
+-7,
+7
+]
+},
+{
+"label": "Offer a small compromise",
+"out": "Everyone gets 70% of what they wanted. Everyone moans, quietly.",
+"fx": [
+0,
+2,
+2
+]
+}
+]
+},
+{
+"id": 31,
+"min": 72,
+"score": "2-1 down",
+"title": "Switch to three at the back",
+"text": "You are a goal down and your wing-backs are flying. A tactical tweak could win it, or lose it.",
+"options": [
+{
+"label": "Go to a back three",
+"out": "The shape works. The extra man in midfield makes the difference.",
+"fx": [
+6,
+0,
+3
+]
+},
+{
+"label": "Add a target man up front",
+"out": "A long ball, a flick, a goal. Pure chaos.",
+"fx": [
+5,
+1,
+1
+]
+},
+{
+"label": "Stay with the plan",
+"out": "You lose 2-1. A fine plan, a fine loss.",
+"fx": [
+-3,
+2,
+-2
+]
+}
+]
+},
+{
+"id": 32,
+"min": 0,
+"score": "pre-match",
+"title": "The rival's ex",
+"text": "A bitter rival is coming to your stadium. A player from their old club is in your team and the fans are chanting at him.",
+"options": [
+{
+"label": "Start him and trust him",
+"out": "He scores. The stadium loves him now.",
+"fx": [
+6,
+0,
+3
+]
+},
+{
+"label": "Leave him out to protect him",
+"out": "Kind, safe, and a bit sad. The squad appreciates it.",
+"fx": [
+-2,
+1,
+5
+]
+},
+{
+"label": "Play him as a late sub",
+"out": "He comes on to boos, then a goal. Epic.",
+"fx": [
+5,
+0,
+2
+]
+}
+]
+},
+{
+"id": 33,
+"min": 88,
+"score": "3-3",
+"title": "The big decision",
+"text": "A thrilling game. 3-3. A draw is acceptable but not great. One last attack?",
+"options": [
+{
+"label": "Send everyone forward",
+"out": "A header, a post, a goal at the other end. Football is cruel.",
+"fx": [
+-4,
+-3,
+-2
+]
+},
+{
+"label": "Settle for the draw",
+"out": "Sensible. The fans clap, politely.",
+"fx": [
+0,
+3,
+1
+]
+},
+{
+"label": "Send half the team forward",
+"out": "A lucky bounce, a winner. You earn a statue.",
+"fx": [
+8,
+3,
+3
+]
+}
+]
+},
+{
+"id": 34,
+"min": 0,
+"score": "pre-match",
+"title": "A new signing arrives",
+"text": "A big-money winger arrives on deadline day. He says he wants to play every minute.",
+"options": [
+{
+"label": "Promise him a starting spot",
+"out": "He is thrilled. The incumbent is not.",
+"fx": [
+3,
+3,
+-6
+]
+},
+{
+"label": "Tell him he must earn it",
+"out": "He nods, grudgingly. The incumbent smiles.",
+"fx": [
+0,
+-1,
+5
+]
+},
+{
+"label": "Introduce him as a game changer from the bench",
+"out": "He accepts. The role fits.",
+"fx": [
+1,
+2,
+3
+]
+}
+]
+},
+{
+"id": 35,
+"min": 40,
+"score": "0-2",
+"title": "Goalkeeper's bad day",
+"text": "Your keeper has made two errors. The crowd is chanting for his head.",
+"options": [
+{
+"label": "Substitute him at half-time",
+"out": "The crowd cheers. The keeper is crushed.",
+"fx": [
+3,
+1,
+-8
+]
+},
+{
+"label": "Back him with a public statement",
+"out": "He plays like a wall in the second half.",
+"fx": [
+-1,
+0,
+8
+]
+},
+{
+"label": "Make no change, speak to him at the break",
+"out": "He recovers quietly. 2-1 final, you lose.",
+"fx": [
+0,
+1,
+4
+]
+}
+]
+},
+{
+"id": 36,
+"min": 0,
+"score": "pre-match",
+"title": "The youth cup",
+"text": "Your academy side is in a cup final the same weekend as your league match. You are invited.",
+"options": [
+{
+"label": "Attend the final",
+"out": "The kids are over the moon. You miss training.",
+"fx": [
+4,
+-1,
+2
+]
+},
+{
+"label": "Send an assistant",
+"out": "Efficient. The academy director sighs.",
+"fx": [
+-1,
+2,
+-2
+]
+},
+{
+"label": "Watch the final on TV with the squad",
+"out": "A nice bonding moment. The press loves it.",
+"fx": [
+3,
+1,
+4
+]
+}
+]
+},
+{
+"id": 37,
+"min": 58,
+"score": "1-0 up",
+"title": "Rain and mud",
+"text": "The pitch is a bog. Your passing side cannot play. Their direct style is thriving.",
+"options": [
+{
+"label": "Go long and fight",
+"out": "Ugly, but it works. You steal a 1-0.",
+"fx": [
+0,
+4,
+3
+]
+},
+{
+"label": "Keep your style",
+"out": "You get stuck in the mud. They equalise.",
+"fx": [
+-3,
+-3,
+-1
+]
+},
+{
+"label": "Mix it up and use set pieces",
+"out": "A set-piece goal on 80 minutes. The coach smiles.",
+"fx": [
+3,
+3,
+3
+]
+}
+]
+},
+{
+"id": 38,
+"min": 0,
+"score": "pre-match",
+"title": "Fan protest",
+"text": "The fans plan a protest before kick-off about ticket prices. Journalists are asking what you think.",
+"options": [
+{
+"label": "Stand with the fans",
+"out": "Cheers from the stands. Anger from the boardroom.",
+"fx": [
+9,
+-7,
+1
+]
+},
+{
+"label": "Stay out of it",
+"out": "Neutral and cowardly. The fans are quiet.",
+"fx": [
+-3,
+3,
+0
+]
+},
+{
+"label": "Say it's the board's call but you understand",
+"out": "Diplomatic. Nobody is happy, nobody is furious.",
+"fx": [
+2,
+-1,
+1
+]
+}
+]
+},
+{
+"id": 39,
+"min": 52,
+"score": "2-2",
+"title": "The big-money striker",
+"text": "Your 80m striker has missed three sitters. The fans are on his back.",
+"options": [
+{
+"label": "Take him off",
+"out": "The fans cheer. He weeps in the tunnel.",
+"fx": [
+3,
+-3,
+-6
+]
+},
+{
+"label": "Keep him on, he'll score",
+"out": "He scores a hat-trick in 20 minutes. You look like a genius.",
+"fx": [
+7,
+3,
+3
+]
+},
+{
+"label": "Move him wide, change his role",
+"out": "A quiet tactical fix. It works partly.",
+"fx": [
+1,
+2,
+3
+]
+}
+]
+},
+{
+"id": 40,
+"min": 0,
+"score": "pre-match",
+"title": "The mascot incident",
+"text": "Your club mascot has been caught in a viral video doing something silly. The press wants a reaction.",
+"options": [
+{
+"label": "Laugh it off",
+"out": "The fans love the humour.",
+"fx": [
+6,
+-2,
+1
+]
+},
+{
+"label": "Fine the mascot",
+"out": "Weird. The fans boo you.",
+"fx": [
+-5,
+2,
+-1
+]
+},
+{
+"label": "Stay silent",
+"out": "The news cycle moves on in a day.",
+"fx": [
+0,
+1,
+0
+]
+}
+]
+},
+{
+"id": 41,
+"min": 63,
+"score": "1-0 down",
+"title": "Rival manager mind games",
+"text": "The opposing manager has been celebrating at the touchline like they've already won. Your players noticed.",
+"options": [
+{
+"label": "Ignore and focus",
+"out": "Cool as ice. The boys snap out of it.",
+"fx": [
+1,
+3,
+3
+]
+},
+{
+"label": "Confront him at full time",
+"out": "The video clip does the rounds. Mixed reviews.",
+"fx": [
+5,
+-5,
+2
+]
+},
+{
+"label": "Use it as fuel for the dressing room",
+"out": "Your players run harder than ever. An equaliser follows.",
+"fx": [
+3,
+1,
+6
+]
+}
+]
+},
+{
+"id": 42,
+"min": 0,
+"score": "pre-match",
+"title": "Tactical homework",
+"text": "The analyst has found a flaw in their back line. Exploiting it means a big change in how you play.",
+"options": [
+{
+"label": "Rewrite the plan",
+"out": "The team struggles to adapt in the first half. They get it by the end.",
+"fx": [
+0,
+-1,
+-2
+]
+},
+{
+"label": "Make a small tweak",
+"out": "Safe, effective, subtle.",
+"fx": [
+1,
+3,
+3
+]
+},
+{
+"label": "Ignore the data",
+"out": "Stubborn. You lose by a late goal.",
+"fx": [
+-3,
+-3,
+-2
+]
+}
+]
+},
+{
+"id": 43,
+"min": 80,
+"score": "0-0",
+"title": "Substitute shouting",
+"text": "Your bench is loudly telling you who should come on. They've never been more annoying.",
+"options": [
+{
+"label": "Listen to the bench",
+"out": "Democracy! The sub scores. You look humble.",
+"fx": [
+4,
+0,
+3
+]
+},
+{
+"label": "Shut them up",
+"out": "They go quiet. You are the boss.",
+"fx": [
+0,
+2,
+-4
+]
+},
+{
+"label": "Pick the sub you wanted",
+"out": "You make the call. It's a draw.",
+"fx": [
+0,
+2,
+0
+]
+}
+]
+},
+{
+"id": 44,
+"min": 0,
+"score": "pre-match",
+"title": "Contract talks",
+"text": "Your best defender's contract is expiring. He wants a long deal. The board wants a short one.",
+"options": [
+{
+"label": "Back the defender",
+"out": "He signs. The board is displeased.",
+"fx": [
+3,
+-5,
+6
+]
+},
+{
+"label": "Back the board",
+"out": "He sulks and plays badly.",
+"fx": [
+-1,
+5,
+-6
+]
+},
+{
+"label": "Pitch a middle path",
+"out": "Two years, a release clause. Everyone is lukewarm.",
+"fx": [
+1,
+1,
+1
+]
+}
+]
+},
+{
+"id": 45,
+"min": 57,
+"score": "0-0",
+"title": "Crowd trouble",
+"text": "A flare lands on the pitch. The ref pauses the game. Your players are rattled.",
+"options": [
+{
+"label": "Calm the players",
+"out": "You speak to them in a huddle. They return sharper.",
+"fx": [
+2,
+3,
+3
+]
+},
+{
+"label": "Ask for the game to be abandoned",
+"out": "The ref refuses. You look dramatic.",
+"fx": [
+-2,
+-3,
+0
+]
+},
+{
+"label": "Tell the fans to behave",
+"out": "The stadium announcer repeats it. Mild applause.",
+"fx": [
+3,
+2,
+1
+]
+}
+]
+},
+{
+"id": 46,
+"min": 0,
+"score": "pre-match",
+"title": "The documentary crew",
+"text": "A TV crew wants unrestricted access to the dressing room for a series.",
+"options": [
+{
+"label": "Say yes",
+"out": "Great exposure. A few awkward clips later.",
+"fx": [
+6,
+3,
+-4
+]
+},
+{
+"label": "Say no",
+"out": "Privacy kept. The board is irritated.",
+"fx": [
+-2,
+-3,
+4
+]
+},
+{
+"label": "Allow limited access",
+"out": "A tidy compromise. Mild viewing figures.",
+"fx": [
+2,
+1,
+1
+]
+}
+]
+},
+{
+"id": 47,
+"min": 77,
+"score": "2-1 up",
+"title": "Experienced head needed",
+"text": "Your young defender looks shaky against a pacey striker. Ten minutes plus stoppage.",
+"options": [
+{
+"label": "Swap him for a veteran",
+"out": "Calm. The veteran wins everything in the air.",
+"fx": [
+0,
+4,
+2
+]
+},
+{
+"label": "Back the kid",
+"out": "He wins two crucial tackles. A star is born.",
+"fx": [
+6,
+0,
+4
+]
+},
+{
+"label": "Add a defensive midfielder",
+"out": "Tight. Boring. Solid.",
+"fx": [
+-2,
+4,
+2
+]
+}
+]
+},
+{
+"id": 48,
+"min": 0,
+"score": "pre-match",
+"title": "The rival's offer",
+"text": "A bigger club wants to speak to you secretly about their job. Your own board has no clue.",
+"options": [
+{
+"label": "Refuse to talk",
+"out": "Loyal. The fans and the board love it.",
+"fx": [
+6,
+6,
+2
+]
+},
+{
+"label": "Take the meeting quietly",
+"out": "Nothing happens. You feel guilty.",
+"fx": [
+-3,
+-5,
+-2
+]
+},
+{
+"label": "Tell the board about the interest",
+"out": "Honest, brave. The board raises your pay.",
+"fx": [
+2,
+4,
+3
+]
+}
+]
+},
+{
+"id": 49,
+"min": 46,
+"score": "1-1",
+"title": "Half-time team talk",
+"text": "The first half was dull. The crowd is restless. You have 10 minutes with the players.",
+"options": [
+{
+"label": "Fiery speech",
+"out": "They respond. It works for 20 minutes.",
+"fx": [
+3,
+0,
+2
+]
+},
+{
+"label": "Tactical chalkboard",
+"out": "A methodical fix. The second half is cleaner.",
+"fx": [
+1,
+3,
+3
+]
+},
+{
+"label": "Humour and a smile",
+"out": "You make them laugh. They play without fear.",
+"fx": [
+3,
+1,
+5
+]
+}
+]
+},
+{
+"id": 50,
+"min": 90,
+"score": "0-0",
+"title": "Last chance",
+"text": "Stoppage time. They concede a free kick 35 yards out. Your keeper can go up, the game is a draw otherwise.",
+"options": [
+{
+"label": "Keeper stays",
+"out": "Sensible. Dull. The draw stands.",
+"fx": [
+-1,
+3,
+0
+]
+},
+{
+"label": "Keeper goes up",
+"out": "The ball is cleared. The keeper is stranded. You lose.",
+"fx": [
+-6,
+-3,
+-2
+]
+},
+{
+"label": "Short free kick, play for a corner",
+"out": "Neat. A corner, a header, a goal. Pandemonium.",
+"fx": [
+8,
+3,
+3
+]
+}
+]
+},
+{
+"id": 51,
+"min": 0,
+"score": "pre-match",
+"title": "The season finale",
+"text": "The final day. A win and you are champions. A draw and it's out of your hands. Press are everywhere.",
+"options": [
+{
+"label": "Treat it as any other game",
+"out": "Calm and focused. The players take the cue.",
+"fx": [
+2,
+3,
+5
+]
+},
+{
+"label": "Tell them this is the biggest day of their careers",
+"out": "Fire in their eyes. Nervous legs.",
+"fx": [
+3,
+-2,
+-4
+]
+},
+{
+"label": "Hide from the press",
+"out": "Nobody sees you until kick-off. The team is relaxed.",
+"fx": [
+-1,
+0,
+4
+]
+}
+]
+}
 ]

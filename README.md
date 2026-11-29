@@ -5,7 +5,7 @@ A 90-second football manager game. Six big calls, fifteen seconds each. Keep the
 **Play it:** https://managers-dilemma.vercel.app
 
 - Daily match: everyone gets the same six situations each day. Streak and best score saved in your browser (localStorage), no sign-up.
-- Quick random match from 26 original scenarios.
+- Quick random match from 50+ original scenarios.
 - Shareable result card (image + link preview).
 - Mobile-first, no club names, badges or player photos. All content is original.
 
